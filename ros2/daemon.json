@@ -1,0 +1,13 @@
+{
+    "default-runtime": "nvidia",
+    "runtimes": {
+        "nvidia": {
+            "args": [],
+            "path": "nvidia-container-runtime"
+        }
+    },
+    "registry-mirrors": [
+	    "https://docker.xuanyuan.me",
+	    "https://qwe67a1n.mirror.aliyuncs.com"
+    ]
+}
